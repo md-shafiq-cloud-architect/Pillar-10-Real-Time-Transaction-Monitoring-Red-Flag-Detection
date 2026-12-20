@@ -1,4 +1,4 @@
-# MASTER_INDEX — Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection
+# MASTER.md & MASTER_INDEX — Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection
 
 | Subject | Code File | Topic | Linked Notes | Keywords |
 |---|---|---|---|---|
