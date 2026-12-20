@@ -1,5 +1,5 @@
 # Topic: FATF Open Account Trade, 3-Level Review System, and Customs-Bank Cross-Check Enforcer
-# Keywords/Synonyms: Open Account trade, 3-level review, BFIU TBML circular, customs data cross-check, RBA
+# Keywords/Synonyms: Open Account trade, 3-level review, FATF-Egmont TBML RBA, customs data cross-check, RBA
 # Cloud, Pillar & Subject: AWS | Pillar-10-Real-Time-Transaction-Monitoring-Red-Flag-Detection | Subject-02-Trade-Based-Money-Laundering-Risk-Indicators
 # Linked Notes: Subject-02 -> Notes [2]
 import os
